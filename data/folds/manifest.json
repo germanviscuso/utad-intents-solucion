@@ -1,0 +1,7 @@
+{
+  "n_folds": 5,
+  "seed": 42,
+  "method": "StratifiedGroupKFold(intent, texto normalizado)",
+  "rows": 13547,
+  "hash": "65aa7222e874b466"
+}
