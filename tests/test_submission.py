@@ -1,6 +1,6 @@
 import pandas as pd
 
-from intenciones.submission import validate_submission
+from intents.submission import validate_submission
 
 TEST = pd.DataFrame({"id": [10, 11, 12], "texto": ["a", "b", "c"]})
 CLASSES = ["alarm_set", "weather_query"]

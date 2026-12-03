@@ -1,8 +1,8 @@
 import numpy as np
 import pandas as pd
 
-from intenciones.data import normalize
-from intenciones.folds import folds_hash, make_folds
+from intents.data import normalize
+from intents.folds import folds_hash, make_folds
 
 
 def toy():

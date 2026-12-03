@@ -1,6 +1,6 @@
 """Ensembles de experimentos ya entrenados (sólo combina probabilidades: tarda segundos).
 
-    uv run python -m intenciones.ensemble tfidf_svm_wc emb_e5b_lr emb_mpnet_lr
+    uv run python -m intents.ensemble tfidf_svm_wc emb_e5b_lr emb_mpnet_lr
 
 Compara tres formas de combinar, todas medidas con CV anidada (lo que se ajusta se ajusta en 4 folds
 y se mide en el 5.º, nunca en el mismo fold que se reporta):

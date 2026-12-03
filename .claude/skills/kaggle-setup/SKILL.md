@@ -1,6 +1,6 @@
 ---
 name: kaggle-setup
-description: Preparar la competición de intenciones — ficha y reglas literales, descarga de datos, EDA, validación adversaria, folds congelados y métrica comprobada. Todo queda en COMPETITION.md. Úsalo al empezar, o cuando cambien las reglas o los datos.
+description: Preparar la competición de intents — ficha y reglas literales, descarga de datos, EDA, validación adversaria, folds congelados y métrica comprobada. Todo queda en COMPETITION.md. Úsalo al empezar, o cuando cambien las reglas o los datos.
 allowed-tools: Read, Write, Edit, WebFetch, Bash(kaggle competitions *), Bash(uv run *), Bash(ls *), Bash(unzip *), Bash(shasum *)
 ---
 
@@ -25,7 +25,7 @@ Credenciales: el CLI de Kaggle ya está autenticado por el alumno. **No las leas
    - pares de intents que se confunden por el nombre (p. ej. `calendar_query` / `calendar_set`).
 5. **Validación adversaria:** ¿se distingue train de test? TF-IDF + regresión logística, AUC con CV. ≈ 0,5 → los folds
    aleatorios imitan al LB. Si no, busca qué separa y avisa.
-6. **Folds congelados:** `uv run python -m intenciones.folds` (una sola vez). Comprueba con `leakage-auditor`:
+6. **Folds congelados:** `uv run python -m intents.folds` (una sola vez). Comprueba con `leakage-auditor`:
    repetidas en el mismo fold, todas las clases en todos los folds. Apunta el hash.
 7. **Métrica:** `uv run pytest tests/test_metric.py`. Suelos en CV: clase mayoritaria y TF-IDF + LR.
 8. **Dudas para el profesor:** lista numerada en `COMPETITION.md`. Lo dudoso no entra en un envío.

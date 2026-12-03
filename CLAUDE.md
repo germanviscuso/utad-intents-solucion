@@ -1,8 +1,8 @@
-# CLAUDE.md — intenciones
+# CLAUDE.md — intents
 
 Competición privada de Kaggle `utad-dl-2026-intenciones` (bonus track de Deep Learning, U-Tad). Compito **de forma
 individual**. Tarea: dado un mensaje corto en español dirigido a un asistente de voz («ponme una alarma a las siete»),
-predecir su **intención** entre **60 clases** (`alarm_set`, `weather_query`, `play_music`…). Métrica: **accuracy**.
+predecir su **intent** entre **60 clases** (`alarm_set`, `weather_query`, `play_music`…). Métrica: **accuracy**.
 
 La nota sale de umbrales del LB privado: por debajo de `base_submission`, suspenso; entre `base` y `mid`, un 6; entre
 `mid` y `top`, un 8; **por encima de `top_submission`, un 10**. Objetivo: superar `top` con un **ensemble** de modelos,
@@ -13,12 +13,12 @@ Estado vivo (léelo antes de proponer nada): `COMPETITION.md` (reglas literales,
 
 ## Entorno
 
-- Python con `uv` (`uv sync`, `uv run ...`). Nada de `pip install` suelto. Código en `src/intenciones/`, tests en
+- Python con `uv` (`uv sync`, `uv run ...`). Nada de `pip install` suelto. Código en `src/intents/`, tests en
   `tests/`, estilo con `ruff`.
 - Portátil sin GPU dedicada: primero lo que corre en CPU (TF-IDF, embeddings congelados). **Un trabajo pesado a la
   vez**; lo largo se lanza en segundo plano con log propio.
-- Comandos: `uv run python -m intenciones.folds` (sólo una vez), `uv run python -m intenciones.train <modelo>`,
-  `uv run python -m intenciones.ensemble <exp> <exp> ...`, `uv run python -m intenciones.submission <exp>`.
+- Comandos: `uv run python -m intents.folds` (sólo una vez), `uv run python -m intents.train <modelo>`,
+  `uv run python -m intents.ensemble <exp> <exp> ...`, `uv run python -m intents.submission <exp>`.
 
 ## Reglas innegociables
 
@@ -44,9 +44,9 @@ Estado vivo (léelo antes de proponer nada): `COMPETITION.md` (reglas literales,
   del ensemble, el juez del stacking) se elige mirando el mismo fold que luego se reporta: CV anidada (ajustar en 4,
   medir en el 5.º).
 - **Test = media de las probabilidades de los 5 modelos de fold.**
-- **Columnas de probabilidad en orden alfabético de `intent`** (`intenciones.data.labels`), en todos los modelos.
+- **Columnas de probabilidad en orden alfabético de `intent`** (`intents.data.labels`), en todos los modelos.
 - **Envío:** `id,intent`, 2.974 ids únicos e iguales a los de `test.csv` (emparejados por id, no por posición), sólo
-  intents que existan en train, sin nulos. Se valida con `intenciones.submission.validate_submission`.
+  intents que existan en train, sin nulos. Se valida con `intents.submission.validate_submission`.
 - Los textos se leen como texto sin normalizar (`keep_default_na=False`).
 
 ## Cómo trabajar

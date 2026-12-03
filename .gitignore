@@ -22,7 +22,7 @@ __pycache__/
 .claude/settings.local.json
 CLAUDE.local.md
 
-# Se regeneran igual con `uv run python -m intenciones.folds` (el hash de manifest.json lo comprueba)
+# Se regeneran igual con `uv run python -m intents.folds` (el hash de manifest.json lo comprueba)
 data/folds/folds.csv
 
 # Se genera con `uv sync`

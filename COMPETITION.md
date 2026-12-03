@@ -62,7 +62,7 @@ Hash vigente: **`65aa7222e874b466`** (`data/folds/manifest.json`). Revisado por 
 
 ## Métrica
 
-`intenciones.metric.accuracy`, con casos a mano en `tests/test_metric.py`. Suelos en CV: clase mayoritaria ≈ 0,07;
+`intents.metric.accuracy`, con casos a mano en `tests/test_metric.py`. Suelos en CV: clase mayoritaria ≈ 0,07;
 TF-IDF + regresión logística 0,8167.
 
 ## Preentrenados
@@ -76,7 +76,7 @@ TF-IDF + regresión logística 0,8167.
 | `mpnet` | `sentence-transformers/paraphrase-multilingual-mpnet-base-v2` | Apache-2.0 | ídem |
 
 Se cargan en `safetensors` a través de `sentence-transformers`. Son encoders de propósito general, sin cabeza de
-clasificación de intenciones.
+clasificación de intents.
 
 ## Dudas para el profesor
 

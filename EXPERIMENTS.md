@@ -1,7 +1,7 @@
 # EXPERIMENTS
 
 Una fila por experimento evaluado en los **5 folds congelados**. La actualiza el skill `run-experiment`.
-Métrica: accuracy sobre las OOF completas (`intenciones.metric`); además, media ± desviación de los 5 folds.
+Métrica: accuracy sobre las OOF completas (`intents.metric`); además, media ± desviación de los 5 folds.
 Los ensembles se miden con **CV anidada** (pesos y juez ajustados en 4 folds, medidos en el 5.º).
 
 Folds: hash de `data/folds/manifest.json` en la columna `Folds`. Si cambia, las filas anteriores dejan de ser

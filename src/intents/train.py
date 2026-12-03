@@ -1,6 +1,6 @@
 """Entrena un modelo del catálogo en los 5 folds congelados.
 
-    uv run python -m intenciones.train tfidf_svm_wc
+    uv run python -m intents.train tfidf_svm_wc
 
 Guarda en data/preds/<exp>/: oof.npy (probabilidades fuera de fold, una fila por fila de train),
 test.npy (media de las probabilidades de los 5 modelos de fold) y meta.json (CV, folds, tiempo, hash).

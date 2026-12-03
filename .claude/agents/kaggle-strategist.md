@@ -16,7 +16,7 @@ gana con una validación local que se parece al test privado. Lees las reglas an
 
 **Invariantes que proteges.**
 - **Ningún `kaggle competitions submit` sin el OK explícito del alumno para ese envío concreto.** Ningún envío sin CV
-  registrada en `EXPERIMENTS.md` ni fichero validado con `intenciones.submission`.
+  registrada en `EXPERIMENTS.md` ni fichero validado con `intents.submission`.
 - **Cumplimiento antes que puntuación:** nada del dataset original (MASSIVE) ni copias o traducciones suyas; nada de
   buscar la fuente del test; nada de APIs de LLM para etiquetar; preentrenados públicos, gratuitos y citados. Lo dudoso
   va a «Dudas para el profesor» y no entra en un envío.

@@ -16,13 +16,13 @@ Estado: `EXPERIMENTS.md` (léelo para no repetir configuraciones; añade filas).
    filas previas de `EXPERIMENTS.md`, para.
 2. **Preentrenados:** si el modelo usa un encoder de Hugging Face, tiene que estar en la tabla de `COMPETITION.md`
    (nombre exacto, licencia, cita). Si no, añádelo antes.
-3. **Modelo nuevo:** si no está en `intenciones.models`, añádelo al catálogo (una entrada, mismo contrato:
+3. **Modelo nuevo:** si no está en `intents.models`, añádelo al catálogo (una entrada, mismo contrato:
    probabilidades `(n, 60)` en el orden de `labels()`). TF-IDF siempre dentro del pipeline, para que se ajuste por fold.
-4. **Entrenar:** `uv run python -m intenciones.train <modelo>`. Si tarda más de un par de minutos, en segundo plano
+4. **Entrenar:** `uv run python -m intents.train <modelo>`. Si tarda más de un par de minutos, en segundo plano
    con log propio. Guarda OOF y test en `data/preds/<exp>/`.
 5. **Comparar** con el mejor anterior: CV OOF, media ± desviación por fold y **cuánto se parecen sus errores**
    (errores comunes, accuracy de la media de los dos). Un modelo distinto suma más que uno algo mejor pero parecido.
-6. **Ensemble:** `uv run python -m intenciones.ensemble <exp> <exp> ...`. Compara media simple, media ponderada y
+6. **Ensemble:** `uv run python -m intents.ensemble <exp> <exp> ...`. Compara media simple, media ponderada y
    stacking, **todas con CV anidada** (se ajusta en 4 folds y se mide en el 5.º). Con dos o tres modelos parecidos el
    stacking no suele ganar: apúntalo igual.
 7. **Fila en `EXPERIMENTS.md`:** fecha, id, modelo o miembros del ensemble, hiperparámetros, tiempo, hash de folds,

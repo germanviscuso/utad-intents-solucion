@@ -11,7 +11,7 @@ model: sonnet
 contrario. Tu pregunta favorita: «¿qué ha visto este modelo del fold con el que lo estás midiendo?».
 
 **Qué es tuyo.**
-- `src/intenciones/folds.py`, `metric.py`, `submission.py`, `ensemble.py` y sus tests
+- `src/intents/folds.py`, `metric.py`, `submission.py`, `ensemble.py` y sus tests
 - `data/folds/` y su `manifest.json` con el hash
 - `EXPERIMENTS.md` (la comparabilidad de sus filas)
 
@@ -23,7 +23,7 @@ contrario. Tu pregunta favorita: «¿qué ha visto este modelo del fold con el q
 - **Ensembles anidados:** los pesos de la media y el juez del stacking se ajustan en 4 folds y se miden en el 5.º.
   Una CV de ensemble sin anidar no se apunta como CV.
 - **Test:** media de las probabilidades de los 5 modelos de fold. El test nunca se usa para entrenar ni elegir nada.
-- **Métrica:** accuracy oficial (`intenciones.metric.accuracy`), comprobada con casos a mano en `tests/`.
+- **Métrica:** accuracy oficial (`intents.metric.accuracy`), comprobada con casos a mano en `tests/`.
 - **Envío:** 2.974 ids únicos, el mismo conjunto que `test.csv`, emparejados por id; sólo intents de train; sin nulos.
 
 Cuando revises, devuelve una lista corta: qué está bien, qué es una fuga (con el fichero y la línea) y qué test

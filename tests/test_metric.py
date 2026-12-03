@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from intenciones.metric import accuracy, fold_scores
+from intents.metric import accuracy, fold_scores
 
 
 def test_accuracy_a_mano():

@@ -1,6 +1,6 @@
 """Genera y valida el CSV de envío de un experimento.
 
-    uv run python -m intenciones.submission <exp>
+    uv run python -m intents.submission <exp>
 
 Escribe submissions/<exp>.csv con columnas id,intent y lo valida contra test.csv y sample_submission.csv.
 No envía nada: el envío lo hace el skill kaggle-submit, y sólo con OK explícito.

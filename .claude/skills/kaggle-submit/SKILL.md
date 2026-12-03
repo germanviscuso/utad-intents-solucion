@@ -17,7 +17,7 @@ Estado: `SUBMISSIONS.md` (lo lees para contar envíos y no repetir predicciones;
 1. **Sólo experimentos con CV registrada** en `EXPERIMENTS.md` con el hash de folds vigente y marcados «enviables».
 2. **Cumplimiento** contra `COMPETITION.md`: nada del dataset original ni de APIs de LLM; preentrenados públicos y
    citados; ninguna duda pendiente afecta a este envío. Si algo falla, **no se envía**.
-3. **Generar y validar:** `uv run python -m intenciones.submission <exp>` → `submissions/<exp>.csv`. Si el sha256 de
+3. **Generar y validar:** `uv run python -m intents.submission <exp>` → `submissions/<exp>.csv`. Si el sha256 de
    las predicciones ya está en `SUBMISSIONS.md`, no se repite.
 4. **Contar los envíos de hoy** (`kaggle competitions submissions <slug>`). El día de Kaggle es UTC.
 5. **Pedir OK al alumno** con: experimento, CV [media ± desv.], diferencia con el mejor envío, % de predicciones que
