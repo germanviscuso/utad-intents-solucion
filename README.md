@@ -3,8 +3,8 @@
 Solución de referencia del bonus track de IA agéntica (Deep Learning, U-Tad, 2026): el harness completo de Claude Code
 y el código que el agente escribe siguiendo la guía del repo plantilla, con los resultados reales en `EXPERIMENTS.md`.
 
-> Para el profesor. A los alumnos se les da el **repo plantilla**, que trae sólo la guía; este repo es el estado al
-> que deberían llegar.
+> El **repo plantilla** ([utad-intenciones-plantilla](https://github.com/germanviscuso/utad-intenciones-plantilla)) trae sólo
+> la guía; este repo es el estado al que se llega siguiéndola.
 
 ## Qué hay
 
@@ -24,7 +24,7 @@ y el código que el agente escribe siguiendo la guía del repo plantilla, con lo
 uv sync
 kaggle competitions download utad-dl-2026-intenciones -p data/kaggle/ --unzip
 uv run pytest -q
-uv run python -m intenciones.folds                     # una sola vez; hash 65aa7222e874b466
+uv run python -m intenciones.folds                     # regenera folds.csv; el hash debe ser 65aa7222e874b466
 uv run python -m intenciones.train tfidf_svm_wc tfidf_lr_char tfidf_lr_word tfidf_nb_word
 uv run python -m intenciones.train emb_e5s_lr emb_minilm_lr emb_e5b_lr emb_mpnet_lr emb_e5l_lr
 uv run python -m intenciones.ensemble tfidf_svm_wc tfidf_lr_char tfidf_lr_word tfidf_nb_word \
